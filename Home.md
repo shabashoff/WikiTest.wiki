@@ -8,5 +8,6 @@ Welcome to the WikiTest wiki!
 * list 2
 * list 3
 > Test blockquote
-HR test
+
 ***
+HR test
