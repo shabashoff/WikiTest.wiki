@@ -7,9 +7,10 @@ test
 ***
 ![Img test](https://www.ctclove.ru/upload/iblock/ed3/ed3f06615adace6dbff959b6d84b84ce.jpg)
 ***
+`code`
+***
 * list 1
 * list 2
 * list 3
 > Test blockquote
-`code`
 # Русский текст!
