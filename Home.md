@@ -1,6 +1,5 @@
 Welcome to the _W**ikiTest** wiki!_
-# H1 * list in heading
-* hmm
+# H1
 test
 ## H2 test
 ### H3 test
